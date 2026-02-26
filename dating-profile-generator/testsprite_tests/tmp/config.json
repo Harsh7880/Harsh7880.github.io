@@ -1,0 +1,16 @@
+{
+  "status": "commited",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:5173",
+  "executionArgs": {
+    "projectName": "dating-profile-generator",
+    "projectPath": "/Users/harsh/Developer/New Wedding popcorn/dating-profile-generator",
+    "testIds": [],
+    "additionalInstruction": "Focus on UI flows: upload zone visibility, button states, and copy buttons. Skip or mock the Anthropic API call for reliability.",
+    "envs": {
+      "API_KEY": ""
+    }
+  },
+  "serverPort": 51814
+}

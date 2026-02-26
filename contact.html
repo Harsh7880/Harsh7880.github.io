@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us – Wedding Popcorn</title>
+    <meta name="description" content="Contact Wedding Popcorn for wedding planning services in Jaipur. Get a free consultation for your dream wedding or special event.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>" type="image/svg+xml">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="index.html"> <img class="logoblack" src="img/Wedding Popcorn Golden.png" alt="Logo"> </a>
+                </div>
+
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                    <a href="testimonials.html" class="nav-link">Testimonials</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </div>
+
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="services.html" class="mobile-nav-link">Services</a>
+                <a href="gallery.html" class="mobile-nav-link">Gallery</a>
+                <a href="testimonials.html" class="mobile-nav-link">Testimonials</a>
+                <a href="contact.html" class="mobile-nav-link active">Contact</a>
+                <a href="blog.html" class="mobile-nav-link">Blog</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1511795409834-432f7b3f4ddf?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Contact Us</h1>
+            <h2 class="hero-subtitle animate-fade-in-up">Let's Plan Your Perfect Day</h2>
+            <p class="hero-description animate-fade-in-up">
+                Ready to start planning your dream wedding? Get in touch with us for a free consultation 
+                and let's bring your vision to life.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section section-fade-in">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;" class="contact-grid">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="font-size: 32px; font-weight: 700; color: var(--wedding-burgundy); margin-bottom: 24px; font-family: 'Playfair Display', serif;">Get Free Consultation</h2>
+                    <p style="color: #666; margin-bottom: 32px; line-height: 1.6;">
+                        Fill out the form below and we'll get back to you within 24 hours to discuss your special day.
+                    </p>
+                    
+                    <form action="https://api.web3forms.com/submit" method="POST" id="contactForm" class="contact-form" aria-label="Consultation request form">
+                          <input type="hidden" name="access_key" value="ce6887ed-4374-4c68-8421-788744e66ff0">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bride_name">Bride's Name *</label>
+                                <input id="bride_name" type="text" name="bride_name" required placeholder="Enter bride's name">
+                            </div>
+                            <div class="form-group">
+                                <label for="groom_name">Groom's Name *</label>
+                                <input id="groom_name" type="text" name="groom_name" required placeholder="Enter groom's name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input id="email" type="email" name="email" required placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input id="phone" type="tel" name="phone" required placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="wedding_date">Wedding Date</label>
+                                <input id="wedding_date" type="date" name="wedding_date">
+                            </div>
+                            <div class="form-group">
+                                <label for="guest_count">Guest Count</label>
+                                <select id="guest_count" name="guest_count">
+                                    <option value="">Select guest count</option>
+                                    <option value="50-100">50-100 guests</option>
+                                    <option value="100-200">100-200 guests</option>
+                                    <option value="200-300">200-300 guests</option>
+                                    <option value="300-500">300-500 guests</option>
+                                    <option value="500+">500+ guests</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="event_type">Event Type</label>
+                            <select id="event_type" name="event_type">
+                                <option value="">Select event type</option>
+                                <option value="complete-wedding">Complete Wedding Planning</option>
+                                <option value="destination-wedding">Destination Wedding</option>
+                                <option value="engagement">Engagement Ceremony</option>
+                                <option value="reception">Reception Party</option>
+                                <option value="other">Other Event</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your dream wedding..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+                            Send Message
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2 style="font-size: 32px; font-weight: 700; color: var(--wedding-burgundy); margin-bottom: 24px; font-family: 'Playfair Display', serif;">Get In Touch</h2>
+                    <p style="color: #666; margin-bottom: 32px; line-height: 1.6;">
+                        We're here to help make your special day perfect. Reach out to us through any of the following ways.
+                    </p>
+
+                    <div style="display: flex; flex-direction: column; gap: 24px; margin-bottom: 32px;">
+                        <div style="display: flex; align-items: flex-start; gap: 16px; padding: 20px; background: var(--wedding-blush); border-radius: 12px;">
+                            <svg style="width: 24px; height: 24px; color: var(--wedding-rose); margin-top: 4px; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <div>
+                                <h3 style="font-size: 18px; font-weight: 600; color: var(--wedding-burgundy); margin-bottom: 4px;">Phone</h3>
+                                <p style="color: #666;">+91 80056 84607</p>
+                                <p style="color: #666; font-size: 14px;">Mon-Sat: 9 AM - 8 PM</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: flex-start; gap: 16px; padding: 20px; background: var(--wedding-blush); border-radius: 12px;">
+                            <svg style="width: 24px; height: 24px; color: var(--wedding-rose); margin-top: 4px; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <div>
+                                <h3 style="font-size: 18px; font-weight: 600; color: var(--wedding-burgundy); margin-bottom: 4px;">Email</h3>
+                                <p style="color: #666;">info.weddingpopcornjaipur@gmail.com</p>
+                                <p style="color: #666; font-size: 14px;">We reply within 24 hours</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: flex-start; gap: 16px; padding: 20px; background: var(--wedding-blush); border-radius: 12px;">
+                            <svg style="width: 24px; height: 24px; color: var(--wedding-rose); margin-top: 4px; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <div>
+                                <h3 style="font-size: 18px; font-weight: 600; color: var(--wedding-burgundy); margin-bottom: 4px;">Office Address</h3>
+                                <p style="color: #666;">41, Street no. 3, Shanti Path<br>RPA Road, Jaipur, Rajasthan 302001</p>
+                                <p style="color: #666; font-size: 14px;">Visit by appointment</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 style="font-size: 20px; font-weight: 600; color: var(--wedding-burgundy); margin-bottom: 16px;">Follow Us</h3>
+                        <div style="display: flex; gap: 16px;">
+                            <a href="#" style="width: 48px; height: 48px; background: var(--wedding-rose); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: background-color 0.3s ease;">
+                                <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/" style="width: 48px; height: 48px; background: var(--wedding-rose); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: background-color 0.3s ease;">
+                                <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                                    <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                                </svg>
+                            </a>
+                            <a href="#" style="width: 48px; height: 48px; background: var(--wedding-rose); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: background-color 0.3s ease;">
+                                <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section section-fade-in" style="background: var(--wedding-blush); padding-top: 0;">
+        <div class="container">
+            <h2 style="font-size: 32px; font-weight: 700; color: var(--wedding-burgundy); margin-bottom: 24px; text-align: center; font-family: 'Playfair Display', serif;">Find Us</h2>
+            <div style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); height: 400px; display: flex; align-items: center; justify-content: center; color: #666;">
+                <div style="text-align: center;">
+                    <svg style="width: 48px; height: 48px; color: var(--wedding-rose); margin-bottom: 16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d227621.64776644955!2d75.787779!3d26.948265!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db3c6a46e0547%3A0xb6ca7d721638a8ac!2sstudio%20popcorn!5e0!3m2!1sen!2sin!4v1751203687525!5m2!1sen!2sin" width="1100" height="360" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <p style="font-size: 14px; margin-top: 8px;">123 Palace Road, C-Scheme, Jaipur, Rajasthan 302001</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg class="heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7 7-7z"/>
+                        </svg>
+                        <span>Wedding Popcorn</span>
+                    </div>
+                    <p class="footer-description">
+                        Creating magical moments and unforgettable celebrations in the Pink City of Jaipur. 
+                        Your dream wedding is our passion.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/weddingpopcorn_jaipur/" target="_blank" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                                <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.youtube.com/@weddingpopcorn8335"  target="_blank"  class="social-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M22.54 6.42c-.2-.75-.78-1.33-1.53-1.53C19.5 4.5 12 4.5 12 4.5s-7.5 0-8.99.39c-.75.2-1.33.78-1.53 1.53C1 7.91 1 12 1 12s0 4.09.48 5.58c.2.75.78 1.33 1.53 1.53C4.5 19.5 12 19.5 12 19.5s7.5 0 8.99-.39c.75-.2 1.33-.78 1.53-1.53.48-1.49.48-5.58.48-5.58s0-4.09-.48-5.58zM10 15.5v-7l6 3.5-6 3.5z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="gallery.html">Portfolio</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Our Services</h3>
+                    <ul class="footer-links">
+                        <li>Wedding Planning</li>
+                        <li>Event Management</li>
+                        <li>Decoration</li>
+                        <li>Catering</li>
+                        <li>Destination Weddings</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>+91 80056 84607</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>info.weddingpopcornjaipur@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                             <span>41, Street no. 3, Shanti Path<br>RPA Road, Jaipur, Rajasthan 302001</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© Wedding Popcorn Pvt. Ltd. <span id="year">2025</span>. All rights reserved. Made with ❤️ for unforgettable moments.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

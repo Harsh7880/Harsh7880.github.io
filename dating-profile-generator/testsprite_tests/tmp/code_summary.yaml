@@ -1,0 +1,55 @@
+version: "2"
+type: frontend
+tech_stack:
+  - JavaScript
+  - React
+  - Vite
+  - JSX
+routes:
+  - path: /
+    file: src/App.jsx
+    auth_required: false
+    description: Single-page dating profile generator (upload, loading, results steps)
+features:
+  - name: Upload selfie and generate dating profile
+    description: User uploads a photo (click or drag-drop), then clicks to generate AI profile answers and photo prompts
+    files:
+      - src/App.jsx
+    entry_route: /
+    user_interactions:
+      - See header "ProfileAI" and upload zone "Drop your selfie here"
+      - Click upload zone or use file input to select an image (JPG, PNG, WEBP under 5MB)
+      - See preview and "Photo ready!" after valid image upload
+      - Click "Generate My Dating Profile" button
+      - See loading spinner and "Crafting your profile..." (API call in progress)
+    api_calls:
+      - method: POST
+        endpoint: https://api.anthropic.com/v1/messages
+    auth_required: false
+  - name: View results and copy content
+    description: After generation, user sees vibe tags, profile answers, and 6 photo prompts with copy buttons
+    files:
+      - src/App.jsx
+    entry_route: /
+    user_interactions:
+      - See "Your Profile" with vibe tags and style summary
+      - See "Your Hinge / Tinder Answers" cards with Copy buttons
+      - Click Copy on answer or prompt to copy to clipboard
+      - See "Pro Tips" section
+      - Click "Start Over" to return to upload step
+    api_calls: []
+    auth_required: false
+  - name: Error handling for invalid upload
+    description: Non-image or oversized file shows error message
+    files:
+      - src/App.jsx
+    entry_route: /
+    user_interactions:
+      - Upload non-image file and see "Please upload an image file (JPG, PNG, WEBP)"
+      - Upload image over 5MB and see "Image too large. Please use an image under 5MB."
+    api_calls: []
+    auth_required: false
+known_limitations:
+  - issue: Full flow requires valid Anthropic API key; tests can cover UI only without real API
+    location: src/App.jsx
+    impact: Generate button triggers real API call; mock or skip API in tests for reliability

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "TC001",
+    "title": "Upload page loads with header and upload zone",
+    "description": "Verify the app loads and shows ProfileAI header and drop zone for selfie upload",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      { "type": "action", "description": "Navigate to the app root (localhost)" },
+      { "type": "assertion", "description": "Verify header shows ProfileAI and text about uploading a selfie" },
+      { "type": "assertion", "description": "Verify upload zone shows Drop your selfie here or click to browse" }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Generate button is disabled until image is uploaded",
+    "description": "Verify Generate My Dating Profile button is disabled when no image is selected",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      { "type": "action", "description": "Navigate to the app root" },
+      { "type": "assertion", "description": "Verify Generate My Dating Profile button is disabled" }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "Invalid file shows error message",
+    "description": "Upload a non-image file and verify error message is shown",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      { "type": "action", "description": "Navigate to the app root" },
+      { "type": "action", "description": "Select or drop a non-image file (e.g. .txt)" },
+      { "type": "assertion", "description": "Verify error message about image file (JPG, PNG, WEBP) is displayed" }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Valid image upload shows preview and enables Generate",
+    "description": "After uploading a valid image, preview and Generate button are shown and enabled",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      { "type": "action", "description": "Navigate to the app root" },
+      { "type": "action", "description": "Upload a valid small image (JPG/PNG under 5MB)" },
+      { "type": "assertion", "description": "Verify image preview and Photo ready message appear" },
+      { "type": "assertion", "description": "Verify Generate My Dating Profile button is enabled" }
+    ]
+  },
+  {
+    "id": "TC005",
+    "title": "Start Over returns to upload step",
+    "description": "From results view, Start Over button resets to upload screen (requires mock or completed generation)",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      { "type": "action", "description": "Navigate to app and reach results view (e.g. after mock API or real run)" },
+      { "type": "action", "description": "Click Start Over button" },
+      { "type": "assertion", "description": "Verify upload zone is visible again and results are cleared" }
+    ]
+  }
+]
